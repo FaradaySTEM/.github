@@ -1,4 +1,4 @@
-# FaradaySTEM
+# Faraday STEM
 
 Ecosistema de infraestructura, plataforma y desarrollo bajo el dominio **`faraday.org.mx`**.
 
